@@ -1,0 +1,13 @@
+![Deadfred's Daily GitHub Retro Report](assets/header.png)
+
+# Deadfred's Daily GitHub Retro Report
+
+Daily list of happening retro items on GitHub — new and updated repos for the handhelds I test, the makers behind them, firmware and emulator projects, Android recomps and decomps. Curated by me.
+
+## Reports
+
+- [December 1, 2026](2026-12-01.md) — 138 new, 89 updated
+
+---
+
+Retro Gaming With Deadfred — [YouTube](https://www.youtube.com/@RetroGamingWithDeadfred) · [X](https://x.com/RetroDeadFred) · [Instagram](https://www.instagram.com/retrodeadfred)
