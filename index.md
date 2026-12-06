@@ -6,6 +6,7 @@ Daily list of happening retro items on GitHub — new and updated repos for the 
 
 ## Reports
 
+- [December 6, 2026](2026-12-06.md) — 94 new, 122 updated
 - [December 5, 2026](2026-12-05.md) — 99 new, 122 updated
 - [December 4, 2026](2026-12-04.md) — 101 new, 134 updated
 - [December 3, 2026](2026-12-03.md) — 109 new, 117 updated
