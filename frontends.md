@@ -1,103 +1,125 @@
 # Front Ends & Launchers for Android Handhelds
 
-Every Android front end and launcher the daily GitHub watch has turned up — Thor, Odin, Retroid, RG DS and friends — collected in one place so you can skip the rest of the report. Backfilled from December 2026 and updated daily. Newest finds first in each section.
+Every Android front end and launcher the daily GitHub watch has turned up — Thor, Odin, Retroid, RG DS and friends — collected in one place so you can skip the rest of the report. Backfilled from December 2026 and updated daily.
 
 [← Back to the daily report](index.html)
 
-## Dual-screen Android handhelds (21)
+<style>
+.fe-controls{display:flex;flex-wrap:wrap;gap:.6rem;align-items:end;margin:1rem 0}
+.fe-controls label{display:flex;flex-direction:column;gap:.25rem;font-size:.85rem;font-weight:600}
+.fe-controls input,.fe-controls select{font:inherit;padding:.5rem;border:1px solid #888;border-radius:.4rem;min-height:2.6rem}
+.fe-controls input{min-width:min(18rem,80vw)}
+.fe-filters{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 1rem}
+.fe-filters button{font:inherit;padding:.45rem .8rem;border:1px solid #888;border-radius:999px;background:transparent;cursor:pointer;min-height:2.6rem}
+.fe-filters button[aria-pressed="true"]{background:#222;color:#fff;border-color:#222}
+@media (prefers-color-scheme:dark){.fe-filters button[aria-pressed="true"]{background:#eee;color:#111}}
+.fe-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(19rem,100%),1fr));gap:.8rem;padding:0;list-style:none}
+.fe-card{border:1px solid #9995;border-radius:.6rem;padding:.8rem}
+.fe-card h3{margin:.1rem 0 .4rem;font-size:1rem;word-break:break-word}
+.fe-badge{display:inline-block;font-size:.72rem;font-weight:700;border:1px solid #888;border-radius:999px;padding:.1rem .5rem;margin-right:.3rem}
+.fe-meta{font-size:.82rem;opacity:.85}
+.fe-card p{margin:.4rem 0}
+.fe-card img{max-width:100%;height:auto;border-radius:.4rem}
+.fe-empty{padding:1rem;border:1px dashed #888;border-radius:.6rem}
+.fe-controls button{font:inherit;padding:.5rem .8rem;min-height:2.6rem;cursor:pointer}
+</style>
 
-- [adrigm/avalon-releases](https://github.com/adrigm/avalon-releases) — ★31 — first seen Jan 1, 2027, last seen Jan 1, 2027
-  A free launcher for Android handhelds. Made for two screens, at home on one. (avalon-launcher.com) Added manually Jan 1, 2027.
-- [aguado2323-rgb/bisel](https://github.com/aguado2323-rgb/bisel) — ★0 — first seen Dec 25, 2026, last seen Dec 31, 2026
-  Launcher para AYN Thor y Odin 3 Portal
-- [Messy-Mess90/AYAHome](https://github.com/Messy-Mess90/AYAHome) — ★0 — first seen Dec 31, 2026, last seen Dec 31, 2026
-  Custom Android Home Screen Launcher modeled after AYANEO AYAHome for single-screen and dual-screen gaming handhelds
-- [Sorantik/Five-at-a-Time](https://github.com/Sorantik/Five-at-a-Time) — ★0 — first seen Dec 31, 2026, last seen Dec 31, 2026
-  A tiny home launcher for the AYN Thor that shows only five games at a time. Pick three consoles, draw five games weighted by your taste survey, finish them, draw five more.
-- [ehehrun/ArcDeck](https://github.com/ehehrun/ArcDeck) — ★0 — first seen Dec 30, 2026, last seen Dec 30, 2026
-  Launcher on AYN Thor , Android .  Traditional Coding & Vibe Coding.
-- [bdrangova/pixeldust](https://github.com/bdrangova/pixeldust) — ★0 — first seen Dec 29, 2026, last seen Dec 29, 2026
-  An Android launcher for the AYN Thor, built for one or two screens.
-- [GenKnot/DuoLauncher](https://github.com/GenKnot/DuoLauncher) — ★29 — first seen Dec 6, 2026, last seen Dec 28, 2026
-  Dual-screen game launcher for the Retroid Pocket Duo, AYN Thor, Anbernic RG DS and other dual-screen Android handhelds. Finds your ROMs, sorts them by console, genre and series, fetches covers and ...
-- [nerf-herder-29/WalkThor](https://github.com/nerf-herder-29/WalkThor) — ★23 — first seen Dec 20, 2026, last seen Dec 27, 2026
-  A dual-screen home screen and game frontend for the AYN Thor.
-- [NyteRyzer/RyzerOS](https://github.com/NyteRyzer/RyzerOS) — ★0 — first seen Dec 22, 2026, last seen Dec 26, 2026
-  RyzerOS is a customizable, console-style frontend for the Anbernic RG DS, featuring a dual-screen dashboard, 20 built-in themes, an on-device theme editor, game library management, and per-system p...
-- [SuperiorDG123/Flipside](https://github.com/SuperiorDG123/Flipside) — ★0 — first seen Dec 26, 2026, last seen Dec 26, 2026
-  A free front end for the Retroid Pocket Duo that uses both screens properly. By NICHE WERKS.
-- [xplaysgamesyt/Solis](https://github.com/xplaysgamesyt/Solis) — ★0 — first seen Dec 24, 2026, last seen Dec 24, 2026
-  New 3DS Launcher inspired by the AYN Thor
-- [zall-os/ZallOS](https://github.com/zall-os/ZallOS) — ★1 — first seen Dec 15, 2026, last seen Dec 21, 2026
-  Frontend leve de duas telas para o Anbernic RG DS (Android)
-- [K1M5AN/Twin-Launcher](https://github.com/K1M5AN/Twin-Launcher) — ★0 — first seen Dec 4, 2026, last seen Dec 18, 2026
-  A light dual-screen game launcher for the AYN Thor: 15 top-screen styles, a free-style game grid, widgets, play time and box art. Plain Kotlin, no extra libraries.
-- [liltbsp/kokoro](https://github.com/liltbsp/kokoro) — ★0 — first seen Dec 1, 2026, last seen Dec 17, 2026
-  KOKORO - a dual-screen Flat Y2K game launcher for the AYN Thor
-- [alyraffauf/kirakira](https://github.com/alyraffauf/kirakira) — ★7 — first seen Dec 16, 2026, last seen Dec 16, 2026
-  A simple, performant dual-screen Android launcher.
-- [KVN-92/Infinity-FE](https://github.com/KVN-92/Infinity-FE) — ★0 — first seen Dec 6, 2026, last seen Dec 15, 2026
-  Infinity FE is an android gaming front end launcher, help orgainze all you games in one spot. AYN thor
-- [ZahakJ/tandem](https://github.com/ZahakJ/tandem) — ★7 — first seen Dec 8, 2026, last seen Dec 14, 2026
-  Open-source dual-screen game frontend for Android handhelds
-- [zacaronii/Genkan](https://github.com/zacaronii/Genkan) — ★0 — first seen Dec 4, 2026, last seen Dec 13, 2026
-  Dual-screen launcher and Japanese reading companion for Android handhelds
-- [predmore/foldcade](https://github.com/predmore/foldcade) — ★3 — first seen Dec 3, 2026, last seen Dec 12, 2026
-  An open-source gaming frontend built for the AYN Thor.
-- [hongfengfeiyang999/dual-screen-game-launcher](https://github.com/hongfengfeiyang999/dual-screen-game-launcher) — ★0 — first seen Dec 3, 2026, last seen Dec 3, 2026
-- [banzaibill7/thor-macro](https://github.com/banzaibill7/thor-macro) — ★0 — first seen Dec 1, 2026, last seen Dec 1, 2026
-  Thor Macro Launcher - Game Boy style bottom-screen launcher for AYN Thor
+<div class="fe-controls"><label>Search <input id="fe-q" type="search" placeholder="Name or description…" autocomplete="off"></label><label>Sort by <select id="fe-sort"><option value="last">Last seen (newest)</option><option value="stars">Stars (most)</option><option value="name">Name (A–Z)</option><option value="first">First seen (newest)</option></select></label><button id="fe-clear" type="button">Clear</button></div>
 
-## Android handhelds (single-screen / general) (17)
+<div class="fe-filters" role="group" aria-label="Filter by category"><button type="button" data-cat="all" aria-pressed="true">All (42)</button><button type="button" data-cat="dual" aria-pressed="false">Dual-screen (21)</button><button type="button" data-cat="single" aria-pressed="false">Single-screen / general (17)</button><button type="button" data-cat="es-de" aria-pressed="false">ES-DE forks (3)</button><button type="button" data-cat="curated" aria-pressed="false">Curated lists (1)</button></div>
 
-- [Ahmed-Abousaif/Omnidroid](https://github.com/Ahmed-Abousaif/Omnidroid) — ★292 — first seen Jan 1, 2027, last seen Jan 1, 2027
-  All in one emulator on Android! Libretro-powered multi-console frontend for 45 systems, controller-first, with layouts for Retroid, Odin and ANBERNIC handhelds. Added manually Jan 1, 2027.
-- [nori-launcher/Nori](https://github.com/nori-launcher/Nori) — ★16 — first seen Dec 5, 2026, last seen Jan 1, 2027
-  Android launcher for retro handhelds. Reads your ES-DE, Skraper and Pegasus artwork as is. · 레트로 게임 기기를 위한 안드로이드 런처
-- [Beacon Game Launcher (NERDS TAKE OVER)](https://play.google.com/store/apps/details?id=com.radikal.gamelauncher&hl=en_US) — first seen Jan 1, 2027, last seen Jan 1, 2027
-  Paid Android game launcher ($2.99 on Google Play; no GitHub repo) — add your emulators, scrape cover art and metadata, launch games directly. Added manually Jan 1, 2027.
-- [kramattama/orbit-odin](https://github.com/kramattama/orbit-odin) — ★0 — first seen Dec 31, 2026, last seen Jan 1, 2027
-  Fast, lightweight, gamepad-first Android frontend for AYN Odin 2 (EN/ID)
-- [Tortugas12/OdinDeck](https://github.com/Tortugas12/OdinDeck) — ★0 — first seen Dec 26, 2026, last seen Jan 1, 2027
-  Gamepad-first Android home launcher for AYN handhelds, VITURE Beast XR glasses, external displays, and phones.
-- [zcks/DroidHand-Launcher](https://github.com/zcks/DroidHand-Launcher) — ★8 — first seen Dec 22, 2026, last seen Dec 31, 2026
-  面向 Android 掌机的开源游戏前端启动器：基础模式无需 Root，Root 增强解锁休眠/电源、Wi-Fi 直控、性能 HUD、Moonlight 串流等；聚合 Peanuts Native / Banana Native / DroidDeck 游戏。
-- [TapiocaFox/Daijishou](https://github.com/TapiocaFox/Daijishou) — ★2037 — first seen Dec 6, 2026, last seen Dec 30, 2026
-  Daijishō is a retro launcher that manages your retro games libraries. This repo is for assets and served as a main page.
-- [Lililiuliu/OrbitHome](https://github.com/Lililiuliu/OrbitHome) — ★2 — first seen Dec 28, 2026, last seen Dec 30, 2026
-  星轨桌面 · A minimalist Android launcher for the KPA and other landscape handhelds, with gamepad controls and live wallpapers.
-- [jojodogm-ctrl/emufii](https://github.com/jojodogm-ctrl/emufii) — ★1118 — first seen Dec 19, 2026, last seen Dec 26, 2026
-  A free Android frontend that takes local multiplayer online.
-- [mindspotgb/GBHome](https://github.com/mindspotgb/GBHome) — ★0 — first seen Dec 24, 2026, last seen Dec 24, 2026
-  Ultra-lightweight, console-ready Android launcher built for retro gaming — Full gamepad & touch control, 5 views (including realistic Cartridges), custom collections, Wi-Fi game transfer, and Kids ...
-- [CappyT/atrio](https://github.com/CappyT/atrio) — ★0 — first seen Dec 23, 2026, last seen Dec 23, 2026
-  Home screen for the Retroid Pocket 6: your games, and every console setting on top of them
-- [ensapra/romora](https://github.com/ensapra/romora) — ★2 — first seen Dec 6, 2026, last seen Dec 21, 2026
-  Romora is a lightweight, controller-first game launcher for Windows, Linux and Android. Search your games, PC recomps and emulators, pick one, and Romora sets everything up and drops you back where...
-- [Mineminutos/IntoTheBox](https://github.com/Mineminutos/IntoTheBox) — ★1 — first seen Dec 7, 2026, last seen Dec 18, 2026
-  A console-grade Android gaming frontend for emulators and native games, built for both gamepad and touch.
-- [mattxslv/Lumen](https://github.com/mattxslv/Lumen) — ★48 — first seen Dec 7, 2026, last seen Dec 10, 2026
-  A calm, console-style home launcher for Android devices, made for the controller. Selene on Android.
-- [SirSharanChakradhar/SaranPod](https://github.com/SirSharanChakradhar/SaranPod) — ★0 — first seen Dec 6, 2026, last seen Dec 9, 2026
-  SaranPod: an iOS 27 / Liquid Glass iPod-style launcher for the TrimUI Brick (GammaOS / Android). 58 KB, no Gradle, no libraries.
-- [romanoor18/R6DECK](https://github.com/romanoor18/R6DECK) — ★0 — first seen Dec 5, 2026, last seen Dec 5, 2026
-  Steam Deck-style launcher for Retroid Pocket 6
-- [chaaarellano/krnlarcade](https://github.com/chaaarellano/krnlarcade) — ★0 — first seen Dec 2, 2026, last seen Dec 2, 2026
-  Launcher Android para Retroid Pocket 5
+<p id="fe-count" aria-live="polite">Showing 42 of 42 front ends</p>
 
-## ES-DE forks (3)
+<ul class="fe-grid" id="fe-grid">
+<li class="fe-card" data-category="single" data-stars="292" data-last-seen="2027-01-01" data-first-seen="2027-01-01" data-name="ahmed-abousaif/omnidroid" data-search="ahmed-abousaif/omnidroid all in one emulator on android! libretro-powered multi-console frontend for 45 systems, controller-first, with layouts for retroid, odin and anbernic handhelds. added manually jan 1, 2027. single-screen / general"><span class="fe-badge">Single-screen / general</span><h3><a href="https://github.com/Ahmed-Abousaif/Omnidroid">Ahmed-Abousaif/Omnidroid</a></h3><div class="fe-meta">★292 · first seen Jan 1, 2027 · last seen Jan 1, 2027</div><p>All in one emulator on Android! Libretro-powered multi-console frontend for 45 systems, controller-first, with layouts for Retroid, Odin and ANBERNIC handhelds. Added manually Jan 1, 2027.</p></li>
+<li class="fe-card" data-category="dual" data-stars="31" data-last-seen="2027-01-01" data-first-seen="2027-01-01" data-name="adrigm/avalon-releases" data-search="adrigm/avalon-releases a free launcher for android handhelds. made for two screens, at home on one. (avalon-launcher.com) added manually jan 1, 2027. dual-screen"><span class="fe-badge">Dual-screen</span><h3><a href="https://github.com/adrigm/avalon-releases">adrigm/avalon-releases</a></h3><div class="fe-meta">★31 · first seen Jan 1, 2027 · last seen Jan 1, 2027</div><p>A free launcher for Android handhelds. Made for two screens, at home on one. (avalon-launcher.com) Added manually Jan 1, 2027.</p></li>
+<li class="fe-card" data-category="single" data-stars="16" data-last-seen="2027-01-01" data-first-seen="2026-12-05" data-name="nori-launcher/nori" data-search="nori-launcher/nori android launcher for retro handhelds. reads your es-de, skraper and pegasus artwork as is. · 레트로 게임 기기를 위한 안드로이드 런처 single-screen / general"><span class="fe-badge">Single-screen / general</span><h3><a href="https://github.com/nori-launcher/Nori">nori-launcher/Nori</a></h3><div class="fe-meta">★16 · first seen Dec 5, 2026 · last seen Jan 1, 2027</div><p>Android launcher for retro handhelds. Reads your ES-DE, Skraper and Pegasus artwork as is. · 레트로 게임 기기를 위한 안드로이드 런처</p></li>
+<li class="fe-card" data-category="single" data-stars="0" data-last-seen="2027-01-01" data-first-seen="2027-01-01" data-name="beacon game launcher (nerds take over)" data-search="beacon game launcher (nerds take over) paid android game launcher ($2.99 on google play; no github repo) — add your emulators, scrape cover art and metadata, launch games directly. added manually jan 1, 2027. single-screen / general"><span class="fe-badge">Single-screen / general</span><h3><a href="https://play.google.com/store/apps/details?id=com.radikal.gamelauncher&amp;hl=en_US">Beacon Game Launcher (NERDS TAKE OVER)</a></h3><div class="fe-meta">first seen Jan 1, 2027 · last seen Jan 1, 2027</div><p>Paid Android game launcher ($2.99 on Google Play; no GitHub repo) — add your emulators, scrape cover art and metadata, launch games directly. Added manually Jan 1, 2027.</p></li>
+<li class="fe-card" data-category="single" data-stars="0" data-last-seen="2027-01-01" data-first-seen="2026-12-31" data-name="kramattama/orbit-odin" data-search="kramattama/orbit-odin fast, lightweight, gamepad-first android frontend for ayn odin 2 (en/id) single-screen / general"><span class="fe-badge">Single-screen / general</span><h3><a href="https://github.com/kramattama/orbit-odin">kramattama/orbit-odin</a></h3><div class="fe-meta">★0 · first seen Dec 31, 2026 · last seen Jan 1, 2027</div><p>Fast, lightweight, gamepad-first Android frontend for AYN Odin 2 (EN/ID)</p></li>
+<li class="fe-card" data-category="es-de" data-stars="0" data-last-seen="2027-01-01" data-first-seen="2026-12-14" data-name="nitropie/emulationstation-de" data-search="nitropie/emulationstation-de nitropie&#x27;s frontend, fork of https://git.es-de.org/application/es-de-frontend es-de forks"><span class="fe-badge">ES-DE forks</span><h3><a href="https://github.com/nitropie/emulationstation-de">nitropie/emulationstation-de</a></h3><div class="fe-meta">★0 · first seen Dec 14, 2026 · last seen Jan 1, 2027</div><p>nitropie&#x27;s frontend, fork of https://git.es-de.org/application/es-de-frontend</p></li>
+<li class="fe-card" data-category="single" data-stars="0" data-last-seen="2027-01-01" data-first-seen="2026-12-26" data-name="tortugas12/odindeck" data-search="tortugas12/odindeck gamepad-first android home launcher for ayn handhelds, viture beast xr glasses, external displays, and phones. single-screen / general"><span class="fe-badge">Single-screen / general</span><h3><a href="https://github.com/Tortugas12/OdinDeck">Tortugas12/OdinDeck</a></h3><div class="fe-meta">★0 · first seen Dec 26, 2026 · last seen Jan 1, 2027</div><p>Gamepad-first Android home launcher for AYN handhelds, VITURE Beast XR glasses, external displays, and phones.</p></li>
+<li class="fe-card" data-category="single" data-stars="8" data-last-seen="2026-12-31" data-first-seen="2026-12-22" data-name="zcks/droidhand-launcher" data-search="zcks/droidhand-launcher 面向 android 掌机的开源游戏前端启动器：基础模式无需 root，root 增强解锁休眠/电源、wi-fi 直控、性能 hud、moonlight 串流等；聚合 peanuts native / banana native / droiddeck 游戏。 single-screen / general"><span class="fe-badge">Single-screen / general</span><h3><a href="https://github.com/zcks/DroidHand-Launcher">zcks/DroidHand-Launcher</a></h3><div class="fe-meta">★8 · first seen Dec 22, 2026 · last seen Dec 31, 2026</div><p>面向 Android 掌机的开源游戏前端启动器：基础模式无需 Root，Root 增强解锁休眠/电源、Wi-Fi 直控、性能 HUD、Moonlight 串流等；聚合 Peanuts Native / Banana Native / DroidDeck 游戏。</p></li>
+<li class="fe-card" data-category="dual" data-stars="0" data-last-seen="2026-12-31" data-first-seen="2026-12-25" data-name="aguado2323-rgb/bisel" data-search="aguado2323-rgb/bisel launcher para ayn thor y odin 3 portal dual-screen"><span class="fe-badge">Dual-screen</span><h3><a href="https://github.com/aguado2323-rgb/bisel">aguado2323-rgb/bisel</a></h3><div class="fe-meta">★0 · first seen Dec 25, 2026 · last seen Dec 31, 2026</div><p>Launcher para AYN Thor y Odin 3 Portal</p></li>
+<li class="fe-card" data-category="curated" data-stars="0" data-last-seen="2026-12-31" data-first-seen="2026-12-12" data-name="gtsync/awesome-dualscreen-frontends" data-search="gtsync/awesome-dualscreen-frontends a list of dual scren android launchers intended for ayn thor and similar handheld dual screen devices like retroid pocket duo curated lists"><span class="fe-badge">Curated lists</span><h3><a href="https://github.com/gtsync/awesome-dualscreen-frontends">gtsync/awesome-dualscreen-frontends</a></h3><div class="fe-meta">★0 · first seen Dec 12, 2026 · last seen Dec 31, 2026</div><p>A list of dual scren android launchers intended for AYN Thor and similar handheld dual screen devices like Retroid Pocket Duo</p></li>
+<li class="fe-card" data-category="dual" data-stars="0" data-last-seen="2026-12-31" data-first-seen="2026-12-31" data-name="messy-mess90/ayahome" data-search="messy-mess90/ayahome custom android home screen launcher modeled after ayaneo ayahome for single-screen and dual-screen gaming handhelds dual-screen"><span class="fe-badge">Dual-screen</span><h3><a href="https://github.com/Messy-Mess90/AYAHome">Messy-Mess90/AYAHome</a></h3><div class="fe-meta">★0 · first seen Dec 31, 2026 · last seen Dec 31, 2026</div><p>Custom Android Home Screen Launcher modeled after AYANEO AYAHome for single-screen and dual-screen gaming handhelds</p></li>
+<li class="fe-card" data-category="dual" data-stars="0" data-last-seen="2026-12-31" data-first-seen="2026-12-31" data-name="sorantik/five-at-a-time" data-search="sorantik/five-at-a-time a tiny home launcher for the ayn thor that shows only five games at a time. pick three consoles, draw five games weighted by your taste survey, finish them, draw five more. dual-screen"><span class="fe-badge">Dual-screen</span><h3><a href="https://github.com/Sorantik/Five-at-a-Time">Sorantik/Five-at-a-Time</a></h3><div class="fe-meta">★0 · first seen Dec 31, 2026 · last seen Dec 31, 2026</div><p>A tiny home launcher for the AYN Thor that shows only five games at a time. Pick three consoles, draw five games weighted by your taste survey, finish them, draw five more.</p></li>
+<li class="fe-card" data-category="single" data-stars="2037" data-last-seen="2026-12-30" data-first-seen="2026-12-06" data-name="tapiocafox/daijishou" data-search="tapiocafox/daijishou daijishō is a retro launcher that manages your retro games libraries. this repo is for assets and served as a main page. single-screen / general"><span class="fe-badge">Single-screen / general</span><h3><a href="https://github.com/TapiocaFox/Daijishou">TapiocaFox/Daijishou</a></h3><div class="fe-meta">★2037 · first seen Dec 6, 2026 · last seen Dec 30, 2026</div><p>Daijishō is a retro launcher that manages your retro games libraries. This repo is for assets and served as a main page.</p></li>
+<li class="fe-card" data-category="single" data-stars="2" data-last-seen="2026-12-30" data-first-seen="2026-12-28" data-name="lililiuliu/orbithome" data-search="lililiuliu/orbithome 星轨桌面 · a minimalist android launcher for the kpa and other landscape handhelds, with gamepad controls and live wallpapers. single-screen / general"><span class="fe-badge">Single-screen / general</span><h3><a href="https://github.com/Lililiuliu/OrbitHome">Lililiuliu/OrbitHome</a></h3><div class="fe-meta">★2 · first seen Dec 28, 2026 · last seen Dec 30, 2026</div><p>星轨桌面 · A minimalist Android launcher for the KPA and other landscape handhelds, with gamepad controls and live wallpapers.</p></li>
+<li class="fe-card" data-category="dual" data-stars="0" data-last-seen="2026-12-30" data-first-seen="2026-12-30" data-name="ehehrun/arcdeck" data-search="ehehrun/arcdeck launcher on ayn thor , android .  traditional coding &amp; vibe coding. dual-screen"><span class="fe-badge">Dual-screen</span><h3><a href="https://github.com/ehehrun/ArcDeck">ehehrun/ArcDeck</a></h3><div class="fe-meta">★0 · first seen Dec 30, 2026 · last seen Dec 30, 2026</div><p>Launcher on AYN Thor , Android .  Traditional Coding &amp; Vibe Coding.</p></li>
+<li class="fe-card" data-category="es-de" data-stars="0" data-last-seen="2026-12-30" data-first-seen="2026-12-20" data-name="kallin/es-de-frontend" data-search="kallin/es-de-frontend es-de 3.5.0 fork with zero-stat() fast network/nas startup optimization es-de forks"><span class="fe-badge">ES-DE forks</span><h3><a href="https://github.com/Kallin/es-de-frontend">Kallin/es-de-frontend</a></h3><div class="fe-meta">★0 · first seen Dec 20, 2026 · last seen Dec 30, 2026</div><p>ES-DE 3.5.0 fork with zero-stat() fast network/NAS startup optimization</p></li>
+<li class="fe-card" data-category="dual" data-stars="0" data-last-seen="2026-12-29" data-first-seen="2026-12-29" data-name="bdrangova/pixeldust" data-search="bdrangova/pixeldust an android launcher for the ayn thor, built for one or two screens. dual-screen"><span class="fe-badge">Dual-screen</span><h3><a href="https://github.com/bdrangova/pixeldust">bdrangova/pixeldust</a></h3><div class="fe-meta">★0 · first seen Dec 29, 2026 · last seen Dec 29, 2026</div><p>An Android launcher for the AYN Thor, built for one or two screens.</p></li>
+<li class="fe-card" data-category="dual" data-stars="29" data-last-seen="2026-12-28" data-first-seen="2026-12-06" data-name="genknot/duolauncher" data-search="genknot/duolauncher dual-screen game launcher for the retroid pocket duo, ayn thor, anbernic rg ds and other dual-screen android handhelds. finds your roms, sorts them by console, genre and series, fetches covers and ... dual-screen"><span class="fe-badge">Dual-screen</span><h3><a href="https://github.com/GenKnot/DuoLauncher">GenKnot/DuoLauncher</a></h3><div class="fe-meta">★29 · first seen Dec 6, 2026 · last seen Dec 28, 2026</div><p>Dual-screen game launcher for the Retroid Pocket Duo, AYN Thor, Anbernic RG DS and other dual-screen Android handhelds. Finds your ROMs, sorts them by console, genre and series, fetches covers and ...</p></li>
+<li class="fe-card" data-category="dual" data-stars="23" data-last-seen="2026-12-27" data-first-seen="2026-12-20" data-name="nerf-herder-29/walkthor" data-search="nerf-herder-29/walkthor a dual-screen home screen and game frontend for the ayn thor. dual-screen"><span class="fe-badge">Dual-screen</span><h3><a href="https://github.com/nerf-herder-29/WalkThor">nerf-herder-29/WalkThor</a></h3><div class="fe-meta">★23 · first seen Dec 20, 2026 · last seen Dec 27, 2026</div><p>A dual-screen home screen and game frontend for the AYN Thor.</p></li>
+<li class="fe-card" data-category="single" data-stars="1118" data-last-seen="2026-12-26" data-first-seen="2026-12-19" data-name="jojodogm-ctrl/emufii" data-search="jojodogm-ctrl/emufii a free android frontend that takes local multiplayer online. single-screen / general"><span class="fe-badge">Single-screen / general</span><h3><a href="https://github.com/jojodogm-ctrl/emufii">jojodogm-ctrl/emufii</a></h3><div class="fe-meta">★1118 · first seen Dec 19, 2026 · last seen Dec 26, 2026</div><p>A free Android frontend that takes local multiplayer online.</p></li>
+<li class="fe-card" data-category="dual" data-stars="0" data-last-seen="2026-12-26" data-first-seen="2026-12-22" data-name="nyteryzer/ryzeros" data-search="nyteryzer/ryzeros ryzeros is a customizable, console-style frontend for the anbernic rg ds, featuring a dual-screen dashboard, 20 built-in themes, an on-device theme editor, game library management, and per-system p... dual-screen"><span class="fe-badge">Dual-screen</span><h3><a href="https://github.com/NyteRyzer/RyzerOS">NyteRyzer/RyzerOS</a></h3><div class="fe-meta">★0 · first seen Dec 22, 2026 · last seen Dec 26, 2026</div><p>RyzerOS is a customizable, console-style frontend for the Anbernic RG DS, featuring a dual-screen dashboard, 20 built-in themes, an on-device theme editor, game library management, and per-system p...</p></li>
+<li class="fe-card" data-category="dual" data-stars="0" data-last-seen="2026-12-26" data-first-seen="2026-12-26" data-name="superiordg123/flipside" data-search="superiordg123/flipside a free front end for the retroid pocket duo that uses both screens properly. by niche werks. dual-screen"><span class="fe-badge">Dual-screen</span><h3><a href="https://github.com/SuperiorDG123/Flipside">SuperiorDG123/Flipside</a></h3><div class="fe-meta">★0 · first seen Dec 26, 2026 · last seen Dec 26, 2026</div><p>A free front end for the Retroid Pocket Duo that uses both screens properly. By NICHE WERKS.</p></li>
+<li class="fe-card" data-category="single" data-stars="0" data-last-seen="2026-12-24" data-first-seen="2026-12-24" data-name="mindspotgb/gbhome" data-search="mindspotgb/gbhome ultra-lightweight, console-ready android launcher built for retro gaming — full gamepad &amp; touch control, 5 views (including realistic cartridges), custom collections, wi-fi game transfer, and kids ... single-screen / general"><span class="fe-badge">Single-screen / general</span><h3><a href="https://github.com/mindspotgb/GBHome">mindspotgb/GBHome</a></h3><div class="fe-meta">★0 · first seen Dec 24, 2026 · last seen Dec 24, 2026</div><p>Ultra-lightweight, console-ready Android launcher built for retro gaming — Full gamepad &amp; touch control, 5 views (including realistic Cartridges), custom collections, Wi-Fi game transfer, and Kids ...</p></li>
+<li class="fe-card" data-category="dual" data-stars="0" data-last-seen="2026-12-24" data-first-seen="2026-12-24" data-name="xplaysgamesyt/solis" data-search="xplaysgamesyt/solis new 3ds launcher inspired by the ayn thor dual-screen"><span class="fe-badge">Dual-screen</span><h3><a href="https://github.com/xplaysgamesyt/Solis">xplaysgamesyt/Solis</a></h3><div class="fe-meta">★0 · first seen Dec 24, 2026 · last seen Dec 24, 2026</div><p>New 3DS Launcher inspired by the AYN Thor</p></li>
+<li class="fe-card" data-category="single" data-stars="0" data-last-seen="2026-12-23" data-first-seen="2026-12-23" data-name="cappyt/atrio" data-search="cappyt/atrio home screen for the retroid pocket 6: your games, and every console setting on top of them single-screen / general"><span class="fe-badge">Single-screen / general</span><h3><a href="https://github.com/CappyT/atrio">CappyT/atrio</a></h3><div class="fe-meta">★0 · first seen Dec 23, 2026 · last seen Dec 23, 2026</div><p>Home screen for the Retroid Pocket 6: your games, and every console setting on top of them</p></li>
+<li class="fe-card" data-category="single" data-stars="2" data-last-seen="2026-12-21" data-first-seen="2026-12-06" data-name="ensapra/romora" data-search="ensapra/romora romora is a lightweight, controller-first game launcher for windows, linux and android. search your games, pc recomps and emulators, pick one, and romora sets everything up and drops you back where... single-screen / general"><span class="fe-badge">Single-screen / general</span><h3><a href="https://github.com/ensapra/romora">ensapra/romora</a></h3><div class="fe-meta">★2 · first seen Dec 6, 2026 · last seen Dec 21, 2026</div><p>Romora is a lightweight, controller-first game launcher for Windows, Linux and Android. Search your games, PC recomps and emulators, pick one, and Romora sets everything up and drops you back where...</p></li>
+<li class="fe-card" data-category="dual" data-stars="1" data-last-seen="2026-12-21" data-first-seen="2026-12-15" data-name="zall-os/zallos" data-search="zall-os/zallos frontend leve de duas telas para o anbernic rg ds (android) dual-screen"><span class="fe-badge">Dual-screen</span><h3><a href="https://github.com/zall-os/ZallOS">zall-os/ZallOS</a></h3><div class="fe-meta">★1 · first seen Dec 15, 2026 · last seen Dec 21, 2026</div><p>Frontend leve de duas telas para o Anbernic RG DS (Android)</p></li>
+<li class="fe-card" data-category="es-de" data-stars="1" data-last-seen="2026-12-19" data-first-seen="2026-12-18" data-name="purplekairi1312/nekozame-emu-frontend" data-search="purplekairi1312/nekozame-emu-frontend nekozame&#x27;s emulation frontend: a fork of es-de (https://es-de.org) with nekozame&#x27;s theme and new functions es-de forks"><span class="fe-badge">ES-DE forks</span><h3><a href="https://github.com/purplekairi1312/nekozame-emu-frontend">purplekairi1312/nekozame-emu-frontend</a></h3><div class="fe-meta">★1 · first seen Dec 18, 2026 · last seen Dec 19, 2026</div><p>nekozame&#x27;s emulation frontend: a fork of ES-DE (https://es-de.org) with nekozame&#x27;s theme and new functions</p></li>
+<li class="fe-card" data-category="single" data-stars="1" data-last-seen="2026-12-18" data-first-seen="2026-12-07" data-name="mineminutos/intothebox" data-search="mineminutos/intothebox a console-grade android gaming frontend for emulators and native games, built for both gamepad and touch. single-screen / general"><span class="fe-badge">Single-screen / general</span><h3><a href="https://github.com/Mineminutos/IntoTheBox">Mineminutos/IntoTheBox</a></h3><div class="fe-meta">★1 · first seen Dec 7, 2026 · last seen Dec 18, 2026</div><p>A console-grade Android gaming frontend for emulators and native games, built for both gamepad and touch.</p></li>
+<li class="fe-card" data-category="dual" data-stars="0" data-last-seen="2026-12-18" data-first-seen="2026-12-04" data-name="k1m5an/twin-launcher" data-search="k1m5an/twin-launcher a light dual-screen game launcher for the ayn thor: 15 top-screen styles, a free-style game grid, widgets, play time and box art. plain kotlin, no extra libraries. dual-screen"><span class="fe-badge">Dual-screen</span><h3><a href="https://github.com/K1M5AN/Twin-Launcher">K1M5AN/Twin-Launcher</a></h3><div class="fe-meta">★0 · first seen Dec 4, 2026 · last seen Dec 18, 2026</div><p>A light dual-screen game launcher for the AYN Thor: 15 top-screen styles, a free-style game grid, widgets, play time and box art. Plain Kotlin, no extra libraries.</p></li>
+<li class="fe-card" data-category="dual" data-stars="0" data-last-seen="2026-12-17" data-first-seen="2026-12-01" data-name="liltbsp/kokoro" data-search="liltbsp/kokoro kokoro - a dual-screen flat y2k game launcher for the ayn thor dual-screen"><span class="fe-badge">Dual-screen</span><h3><a href="https://github.com/liltbsp/kokoro">liltbsp/kokoro</a></h3><div class="fe-meta">★0 · first seen Dec 1, 2026 · last seen Dec 17, 2026</div><p>KOKORO - a dual-screen Flat Y2K game launcher for the AYN Thor</p></li>
+<li class="fe-card" data-category="dual" data-stars="7" data-last-seen="2026-12-16" data-first-seen="2026-12-16" data-name="alyraffauf/kirakira" data-search="alyraffauf/kirakira a simple, performant dual-screen android launcher. dual-screen"><span class="fe-badge">Dual-screen</span><h3><a href="https://github.com/alyraffauf/kirakira">alyraffauf/kirakira</a></h3><div class="fe-meta">★7 · first seen Dec 16, 2026 · last seen Dec 16, 2026</div><p>A simple, performant dual-screen Android launcher.</p></li>
+<li class="fe-card" data-category="dual" data-stars="0" data-last-seen="2026-12-15" data-first-seen="2026-12-06" data-name="kvn-92/infinity-fe" data-search="kvn-92/infinity-fe infinity fe is an android gaming front end launcher, help orgainze all you games in one spot. ayn thor dual-screen"><span class="fe-badge">Dual-screen</span><h3><a href="https://github.com/KVN-92/Infinity-FE">KVN-92/Infinity-FE</a></h3><div class="fe-meta">★0 · first seen Dec 6, 2026 · last seen Dec 15, 2026</div><p>Infinity FE is an android gaming front end launcher, help orgainze all you games in one spot. AYN thor</p></li>
+<li class="fe-card" data-category="dual" data-stars="7" data-last-seen="2026-12-14" data-first-seen="2026-12-08" data-name="zahakj/tandem" data-search="zahakj/tandem open-source dual-screen game frontend for android handhelds dual-screen"><span class="fe-badge">Dual-screen</span><h3><a href="https://github.com/ZahakJ/tandem">ZahakJ/tandem</a></h3><div class="fe-meta">★7 · first seen Dec 8, 2026 · last seen Dec 14, 2026</div><p>Open-source dual-screen game frontend for Android handhelds</p></li>
+<li class="fe-card" data-category="dual" data-stars="0" data-last-seen="2026-12-13" data-first-seen="2026-12-04" data-name="zacaronii/genkan" data-search="zacaronii/genkan dual-screen launcher and japanese reading companion for android handhelds dual-screen"><span class="fe-badge">Dual-screen</span><h3><a href="https://github.com/zacaronii/Genkan">zacaronii/Genkan</a></h3><div class="fe-meta">★0 · first seen Dec 4, 2026 · last seen Dec 13, 2026</div><p>Dual-screen launcher and Japanese reading companion for Android handhelds</p></li>
+<li class="fe-card" data-category="dual" data-stars="3" data-last-seen="2026-12-12" data-first-seen="2026-12-03" data-name="predmore/foldcade" data-search="predmore/foldcade an open-source gaming frontend built for the ayn thor. dual-screen"><span class="fe-badge">Dual-screen</span><h3><a href="https://github.com/predmore/foldcade">predmore/foldcade</a></h3><div class="fe-meta">★3 · first seen Dec 3, 2026 · last seen Dec 12, 2026</div><p>An open-source gaming frontend built for the AYN Thor.</p></li>
+<li class="fe-card" data-category="single" data-stars="48" data-last-seen="2026-12-10" data-first-seen="2026-12-07" data-name="mattxslv/lumen" data-search="mattxslv/lumen a calm, console-style home launcher for android devices, made for the controller. selene on android. single-screen / general"><span class="fe-badge">Single-screen / general</span><h3><a href="https://github.com/mattxslv/Lumen">mattxslv/Lumen</a></h3><div class="fe-meta">★48 · first seen Dec 7, 2026 · last seen Dec 10, 2026</div><p>A calm, console-style home launcher for Android devices, made for the controller. Selene on Android.</p></li>
+<li class="fe-card" data-category="single" data-stars="0" data-last-seen="2026-12-09" data-first-seen="2026-12-06" data-name="sirsharanchakradhar/saranpod" data-search="sirsharanchakradhar/saranpod saranpod: an ios 27 / liquid glass ipod-style launcher for the trimui brick (gammaos / android). 58 kb, no gradle, no libraries. single-screen / general"><span class="fe-badge">Single-screen / general</span><h3><a href="https://github.com/SirSharanChakradhar/SaranPod">SirSharanChakradhar/SaranPod</a></h3><div class="fe-meta">★0 · first seen Dec 6, 2026 · last seen Dec 9, 2026</div><p>SaranPod: an iOS 27 / Liquid Glass iPod-style launcher for the TrimUI Brick (GammaOS / Android). 58 KB, no Gradle, no libraries.</p></li>
+<li class="fe-card" data-category="single" data-stars="0" data-last-seen="2026-12-05" data-first-seen="2026-12-05" data-name="romanoor18/r6deck" data-search="romanoor18/r6deck steam deck-style launcher for retroid pocket 6 single-screen / general"><span class="fe-badge">Single-screen / general</span><h3><a href="https://github.com/romanoor18/R6DECK">romanoor18/R6DECK</a></h3><div class="fe-meta">★0 · first seen Dec 5, 2026 · last seen Dec 5, 2026</div><p>Steam Deck-style launcher for Retroid Pocket 6</p></li>
+<li class="fe-card" data-category="dual" data-stars="0" data-last-seen="2026-12-03" data-first-seen="2026-12-03" data-name="hongfengfeiyang999/dual-screen-game-launcher" data-search="hongfengfeiyang999/dual-screen-game-launcher  dual-screen"><span class="fe-badge">Dual-screen</span><h3><a href="https://github.com/hongfengfeiyang999/dual-screen-game-launcher">hongfengfeiyang999/dual-screen-game-launcher</a></h3><div class="fe-meta">★0 · first seen Dec 3, 2026 · last seen Dec 3, 2026</div></li>
+<li class="fe-card" data-category="single" data-stars="0" data-last-seen="2026-12-02" data-first-seen="2026-12-02" data-name="chaaarellano/krnlarcade" data-search="chaaarellano/krnlarcade launcher android para retroid pocket 5 single-screen / general"><span class="fe-badge">Single-screen / general</span><h3><a href="https://github.com/chaaarellano/krnlarcade">chaaarellano/krnlarcade</a></h3><div class="fe-meta">★0 · first seen Dec 2, 2026 · last seen Dec 2, 2026</div><p>Launcher Android para Retroid Pocket 5</p></li>
+<li class="fe-card" data-category="dual" data-stars="0" data-last-seen="2026-12-01" data-first-seen="2026-12-01" data-name="banzaibill7/thor-macro" data-search="banzaibill7/thor-macro thor macro launcher - game boy style bottom-screen launcher for ayn thor dual-screen"><span class="fe-badge">Dual-screen</span><h3><a href="https://github.com/banzaibill7/thor-macro">banzaibill7/thor-macro</a></h3><div class="fe-meta">★0 · first seen Dec 1, 2026 · last seen Dec 1, 2026</div><p>Thor Macro Launcher - Game Boy style bottom-screen launcher for AYN Thor</p></li>
+</ul>
 
-- [nitropie/emulationstation-de](https://github.com/nitropie/emulationstation-de) — ★0 — first seen Dec 14, 2026, last seen Jan 1, 2027
-  nitropie's frontend, fork of https://git.es-de.org/application/es-de-frontend
-- [Kallin/es-de-frontend](https://github.com/Kallin/es-de-frontend) — ★0 — first seen Dec 20, 2026, last seen Dec 30, 2026
-  ES-DE 3.5.0 fork with zero-stat() fast network/NAS startup optimization
-- [purplekairi1312/nekozame-emu-frontend](https://github.com/purplekairi1312/nekozame-emu-frontend) — ★1 — first seen Dec 18, 2026, last seen Dec 19, 2026
-  nekozame's emulation frontend: a fork of ES-DE (https://es-de.org) with nekozame's theme and new functions
+<p class="fe-empty" id="fe-empty" hidden>No front ends match — try a shorter search or clear the filters.</p>
 
-## Curated lists (1)
-
-- [gtsync/awesome-dualscreen-frontends](https://github.com/gtsync/awesome-dualscreen-frontends) — ★0 — first seen Dec 12, 2026, last seen Dec 31, 2026
-  A list of dual scren android launchers intended for AYN Thor and similar handheld dual screen devices like Retroid Pocket Duo
+<script>
+(function(){
+ var q=document.getElementById('fe-q'),sort=document.getElementById('fe-sort'),
+ grid=document.getElementById('fe-grid'),count=document.getElementById('fe-count'),
+ empty=document.getElementById('fe-empty'),clear=document.getElementById('fe-clear'),
+ btns=[].slice.call(document.querySelectorAll('.fe-filters button')),
+ cards=[].slice.call(grid.children),cat='all';
+ function apply(push){
+  var needle=q.value.trim().toLowerCase(),shown=0;
+  cards.forEach(function(c){
+   var ok=(cat==='all'||c.dataset.category===cat)&&
+    (!needle||c.dataset.search.indexOf(needle)>-1);
+   c.hidden=!ok; if(ok)shown++;
+  });
+  var sorted=cards.slice().sort(function(a,b){
+   if(sort.value==='stars')return (+b.dataset.stars||0)-(+a.dataset.stars||0)||a.dataset.name.localeCompare(b.dataset.name);
+   if(sort.value==='name')return a.dataset.name.localeCompare(b.dataset.name);
+   if(sort.value==='first')return b.dataset.firstSeen.localeCompare(a.dataset.firstSeen);
+   return b.dataset.lastSeen.localeCompare(a.dataset.lastSeen)||(+b.dataset.stars||0)-(+a.dataset.stars||0);
+  });
+  sorted.forEach(function(c){grid.appendChild(c);});
+  count.textContent='Showing '+shown+' of '+cards.length+' front ends';
+  empty.hidden=shown!==0;
+  btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.cat===cat?'true':'false');});
+  if(push&&window.history&&history.replaceState){
+   var u=new URL(location.href);
+   needle?u.searchParams.set('q',q.value.trim()):u.searchParams.delete('q');
+   cat!=='all'?u.searchParams.set('cat',cat):u.searchParams.delete('cat');
+   sort.value!=='last'?u.searchParams.set('sort',sort.value):u.searchParams.delete('sort');
+   history.replaceState(null,'',u);
+  }
+ }
+ btns.forEach(function(b){b.addEventListener('click',function(){cat=b.dataset.cat;apply(true);});});
+ q.addEventListener('input',function(){apply(true);});
+ sort.addEventListener('change',function(){apply(true);});
+ clear.addEventListener('click',function(){q.value='';cat='all';sort.value='last';apply(true);q.focus();});
+ var p=new URLSearchParams(location.search);
+ if(p.get('q'))q.value=p.get('q');
+ if(p.get('cat')&&btns.some(function(b){return b.dataset.cat===p.get('cat');}))cat=p.get('cat');
+ if(['last','stars','name','first'].indexOf(p.get('sort'))>-1)sort.value=p.get('sort');
+ apply(false);
+})();
+</script>
 
 ---
 
