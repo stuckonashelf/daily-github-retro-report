@@ -4,6 +4,12 @@
 
 Daily list of happening retro items on GitHub — new and updated repos for the handhelds I test, the makers behind them, firmware and emulator projects, Android recomps and decomps. Curated by me.
 
+
+## Front Ends & Launchers
+
+Just want the Android front ends? [Front Ends & Launchers for Android Handhelds](frontends.html) — every launcher the watch has found, collected in one place.
+
+
 ## Reports
 
 ### Latest report — January 1, 2027
