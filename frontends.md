@@ -4,8 +4,10 @@ Every Android front end and launcher the daily GitHub watch has turned up — Th
 
 [← Back to the daily report](index.html)
 
-## Dual-screen Android handhelds (20)
+## Dual-screen Android handhelds (21)
 
+- [adrigm/avalon-releases](https://github.com/adrigm/avalon-releases) — ★31 — first seen Jan 1, 2027, last seen Jan 1, 2027
+  A free launcher for Android handhelds. Made for two screens, at home on one. (avalon-launcher.com) Added manually Jan 1, 2027.
 - [aguado2323-rgb/bisel](https://github.com/aguado2323-rgb/bisel) — ★0 — first seen Dec 25, 2026, last seen Dec 31, 2026
   Launcher para AYN Thor y Odin 3 Portal
 - [Messy-Mess90/AYAHome](https://github.com/Messy-Mess90/AYAHome) — ★0 — first seen Dec 31, 2026, last seen Dec 31, 2026
@@ -46,10 +48,14 @@ Every Android front end and launcher the daily GitHub watch has turned up — Th
 - [banzaibill7/thor-macro](https://github.com/banzaibill7/thor-macro) — ★0 — first seen Dec 1, 2026, last seen Dec 1, 2026
   Thor Macro Launcher - Game Boy style bottom-screen launcher for AYN Thor
 
-## Android handhelds (single-screen / general) (15)
+## Android handhelds (single-screen / general) (17)
 
+- [Ahmed-Abousaif/Omnidroid](https://github.com/Ahmed-Abousaif/Omnidroid) — ★292 — first seen Jan 1, 2027, last seen Jan 1, 2027
+  All in one emulator on Android! Libretro-powered multi-console frontend for 45 systems, controller-first, with layouts for Retroid, Odin and ANBERNIC handhelds. Added manually Jan 1, 2027.
 - [nori-launcher/Nori](https://github.com/nori-launcher/Nori) — ★16 — first seen Dec 5, 2026, last seen Jan 1, 2027
   Android launcher for retro handhelds. Reads your ES-DE, Skraper and Pegasus artwork as is. · 레트로 게임 기기를 위한 안드로이드 런처
+- [Beacon Game Launcher (NERDS TAKE OVER)](https://play.google.com/store/apps/details?id=com.radikal.gamelauncher&hl=en_US) — first seen Jan 1, 2027, last seen Jan 1, 2027
+  Paid Android game launcher ($2.99 on Google Play; no GitHub repo) — add your emulators, scrape cover art and metadata, launch games directly. Added manually Jan 1, 2027.
 - [kramattama/orbit-odin](https://github.com/kramattama/orbit-odin) — ★0 — first seen Dec 31, 2026, last seen Jan 1, 2027
   Fast, lightweight, gamepad-first Android frontend for AYN Odin 2 (EN/ID)
 - [Tortugas12/OdinDeck](https://github.com/Tortugas12/OdinDeck) — ★0 — first seen Dec 26, 2026, last seen Jan 1, 2027
